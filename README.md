@@ -3,7 +3,7 @@
 An offline movie picker web app packaged as a single-file HTML build (`index.html`) with a built-in catalog.
 
 ## Features
-- Works offline with no external API calls or API keys required
+- Works offline with API keys
 - Single-file setup (`index.html`)
 
 ## Usage
